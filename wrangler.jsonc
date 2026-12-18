@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vclatenight",
+  "compatibility_date": "2026-12-18",
+  // Static site: serve the repo root as-is (no build step).
+  "assets": {
+    "directory": "."
+  },
+  // Required by `npx wrangler preview` for pull request preview builds.
+  "previews": {}
+}
